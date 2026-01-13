@@ -1,0 +1,12 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#FFD700"/>
+    <!-- Gold bar -->
+    <rect x="15" y="22" width="34" height="20" fill="#FFC107" rx="2" ry="2"/>
+    <!-- Shine effect -->
+    <rect x="20" y="25" width="24" height="3" fill="#FFF8DC" opacity="0.6"/>
+    <rect x="20" y="30" width="24" height="3" fill="#FFF8DC" opacity="0.4"/>
+    <rect x="20" y="35" width="24" height="3" fill="#FFF8DC" opacity="0.2"/>
+    <!-- Dollar sign -->
+    <text x="32" y="45" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#8B4513" text-anchor="middle">$</text>
+</svg>
